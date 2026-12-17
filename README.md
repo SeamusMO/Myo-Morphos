@@ -10,9 +10,7 @@ Myo-Morphos is a small FastAPI service. You send it a physique photo, and it est
 
 ## Photos
 
-| Before | After (projected) |
-|:---:|:---:|
-| <img src="images/before-after.jpg" alt="Front double biceps, original" width="350"> |
+<img src="IMG_20260514_212533149_HDR_AE(1).jpg" alt="Front double biceps, original" width="350">
 
 ## How it works
 
