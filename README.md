@@ -87,5 +87,4 @@ The latest output image is also saved as `output.jpg` in the working directory.
 - Only the shoulders and arms are changed. Growth is calculated for the torso, legs and other groups but never drawn.
 - The projection covers one year.
 - Scale relies on population averages, such as a 9.25 in head and shoulder width proportional to height.
-- Bicep and triceps each receive half of the total arm volume *per arm*, so arm growth is about double what the distribution intends.
 - Camera angle, lighting, clothing and busy backgrounds can all affect the measurements.
